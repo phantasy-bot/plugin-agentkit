@@ -1,0 +1,21 @@
+{
+  "name": "@phantasy/plugin-agentkit",
+  "version": "2.0.0",
+  "description": "AgentKit integration plugin for Phantasy automations.",
+  "displayName": "AgentKit",
+  "workspace": "automations",
+  "extensionKind": "capability",
+  "adminSurface": {
+    "tabId": "agentkit",
+    "label": "AgentKit",
+    "section": "automations",
+    "workspace": "automations",
+    "kind": "generic",
+    "keywords": [
+      "agentkit",
+      "automation",
+      "agents",
+      "tooling"
+    ]
+  }
+}
